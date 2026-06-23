@@ -1,0 +1,32 @@
+# Dependencies
+backend/venv/
+frontend/node_modules/
+frontend/dist/
+backend/static/
+backend/__pycache__/
+
+# Environment variables
+backend/.env
+.env
+
+# Logs
+*.log
+backend/*.log
+frontend/*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Build
+frontend/dist/
+backend/static/assets/
+backend/static/index.html
